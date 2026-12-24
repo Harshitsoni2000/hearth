@@ -1,0 +1,23 @@
+2026/12/22 20:59:39 hearth serving /Users/harshitsoni/Downloads/tv on 0.0.0.0:8080
+2026/12/22 20:59:39 available at http://192.168.29.244:8080
+2026/12/22 20:59:55 GET /media/RH.mkv range="bytes=0-" status=404 duration=2.4275ms
+2026/12/22 20:59:55 GET /media/RH.mkv range="" status=404 duration=64.666µs
+2026/12/22 21:00:09 GET /media/RH2.mkv range="bytes=0-" status=206 duration=109.933417ms
+2026/12/22 21:00:09 GET /media/RH2.mkv range="bytes=17742835167-" status=206 duration=99.241083ms
+2026/12/22 21:00:10 GET /media/RH2.mkv range="bytes=17743028494-" status=206 duration=191.791µs
+2026/12/22 21:00:10 GET /media/RH2.mkv range="bytes=108-" status=206 duration=69.527959ms
+2026/12/22 21:00:20 GET /media/RH2.mkv range="bytes=126-" status=206 duration=10.586733833s
+2026/12/22 21:00:22 GET /media/RH2.mkv range="bytes=908038375-" status=206 duration=2.077065334s
+2026/12/22 21:00:27 GET /media/RH2.mkv range="bytes=2670128724-" status=206 duration=4.442453375s
+2026/12/22 21:00:28 GET /media/RH2.mkv range="bytes=1785412132-" status=206 duration=2.908188667s
+2026/12/22 21:00:42 GET /media/RH2.mkv range="bytes=910998578-" status=206 duration=13.533248917s
+2026/12/22 21:00:50 GET /media/RH2.mkv range="bytes=1815613704-" status=206 duration=8.119330375s
+2026/12/22 21:00:50 GET /media/RH2.mkv range="bytes=1786914345-" status=206 duration=424.3735ms
+2026/12/22 21:00:51 GET /media/RH2.mkv range="bytes=1785412132-" status=206 duration=522.980917ms
+2026/12/22 21:00:51 GET /media/RH2.mkv range="bytes=1788000165-" status=206 duration=673.72875ms
+2026/12/22 21:00:55 GET /media/RH2.mkv range="bytes=1755123375-" status=206 duration=4.233160708s
+2026/12/22 21:00:57 GET /media/RH2.mkv range="bytes=1723054603-" status=206 duration=1.64986825s
+2026/12/22 21:01:01 GET /media/RH2.mkv range="bytes=1598831145-" status=206 duration=3.796027792s
+2026/12/22 21:01:01 GET /media/RH2.mkv range="bytes=1569349028-" status=206 duration=893.04425ms
+2026/12/22 21:03:40 GET /media/RH2.mkv range="bytes=1635799102-" status=206 duration=2m38.212498792s
+^C%                 
